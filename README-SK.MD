@@ -8,6 +8,7 @@
 # Integrácia LibrelinkUp pre Home Assistant 
 
 
+
 [integration_librelink]: https://github.com/dodog/librelink.git
 [buymecoffee]: https://www.buymeacoffee.com/dodog
 
@@ -17,6 +18,19 @@
 Táto integrácia prepojí údaje vášho kontinuálneho monitora glukózy (CGM) Abbott **FreeStyle LibreLink** do Home Assistant priamo z vášho účtu **LibreLinkUp**.
 
 Pre každého pacienta prepojeného s vaším účtom LibreLinkUp táto integrácia vytvára kompletnú sadu senzorov s vylepšeným výpočtom trendu, ktorý má lepšiu odozvu než natívne zobrazenie trendu senzora.
+
+## Obsah
+
+- [Funkcie](#funkcie)
+- [Entity](#vytvorené-entity)
+- [Príklady](#príklady-kariet-nástenky)
+- [Inštalácia](#inštalácia)
+- [Nastavenie](#nastavenie)
+- [Odstránenie](#odstránenie)
+- [Prispievanie](#prispievanie)
+- [Podporte projekt](#️-podporte-projekt)
+- [Poďakovanie](#poďakovanie)
+---
 
 ## Funkcie
 - 📈 **Vylepšený výpočet trendu** — Presnejší než natívny trend senzora. Používa vážený priemer cez viacero časových okien (1 min, 5 min, 15 min) so vyhladzovacou logikou na zníženie šumu a lepšie vystihnutie skutočných fyziologických zmien namiesto spoliehania sa na surový natívny trend senzora.
@@ -139,9 +153,9 @@ Páči sa vám táto integrácia? Dajte jej ⭐ na GitHube. A ak vám táto inte
 - ☕ [Kúpiť vývoárovi kávu](https://www.buymeacoffee.com/dodog)
 - 💛 [Ko-fi](https://ko-fi.com/dodog)
 
-## Kredity
+## Poďakovanie
 
-Tento projekt je forknutý z práce a postavený na práci [@gillesvs](https://github.com/gillesvs/librelink), [@kubasaw](https://github.com/kubasaw/librelink) a ďalších
+Tento projekt je odvodený a vychádza z práce [@gillesvs](https://github.com/gillesvs/librelink), [@kubasaw](https://github.com/kubasaw/librelink) a ďalších
 
 ## Licencia
 
