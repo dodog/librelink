@@ -21,15 +21,15 @@ Pre každého pacienta prepojeného s vaším účtom LibreLinkUp táto integrá
 
 ## Obsah
 
-- [Funkcie](#funkcie) [⬆](#obsah)
-- [Entity](#vytvorené-entity) [⬆](#obsah)
-- [Príklady](#príklady-kariet-nástenky) [⬆](#obsah)
-- [Inštalácia](#inštalácia) [⬆](#obsah)
-- [Nastavenie](#nastavenie) [⬆](#obsah)
-- [Odstránenie](#odstránenie) [⬆](#obsah)
-- [Prispievanie](#prispievanie) [⬆](#obsah)
-- [Podporte projekt](#️-podporte-projekt) [⬆](#obsah)
-- [Poďakovanie](#poďakovanie) [⬆](#obsah)
+- [Funkcie](#funkcie)
+- [Entity](#vytvorené-entity)
+- [Príklady](#príklady-kariet-nástenky)
+- [Inštalácia](#inštalácia)
+- [Nastavenie](#nastavenie)
+- [Odstránenie](#odstránenie)
+- [Prispievanie](#prispievanie)
+- [Podporte projekt](#️-podporte-projekt)
+- [Poďakovanie](#poďakovanie)
 ---
 
 ## Funkcie
@@ -41,7 +41,11 @@ Pre každého pacienta prepojeného s vaším účtom LibreLinkUp táto integrá
 - 🖥️ **Všetko sa nastavuje cez používateľské rozhranie HA** — nepotrebujete žiadnu znalosť YAML.
 - 🔁 **Overovanie založené na relácii** — token sa automaticky získa na dobu trvania relácie v Home Assistant.
 - 🌍 **Podpora viacerých jazykov** — slovenčina, angličtina, nemčina, francúzština, poľština.
-   
+---
+
+[⬆ Späť na obsah](#obsah)
+
+
 ## Vytvorené entity   
 
 ### `sensor`
@@ -66,6 +70,10 @@ Pre každého pacienta prepojeného s vaším účtom LibreLinkUp táto integrá
 | Je vysoká | `true`, ak je hladina glukózy vyššia ako nastavená horná hranica. |
 | Je nízka | `true`, ak je hladina glukózy nižšia ako nastavená dolná hranica. |       
 
+---
+
+[⬆ Späť na obsah](#obsah)
+
 ## Príklady kariet nástenky
 
 Trendy glukózy môžete vizualizovať pomocou 
@@ -79,7 +87,9 @@ alebo môžete použiť [LibreLink Extended Card](https://github.com/dodog/libre
 
 alebo [SugarTV Card](https://github.com/wiltodelta/homeassistant-sugartv-card), ktorá si sama nájde trend a čas merania tejto integrácie (`glucose_value: sensor.jane_doe_measurement`) <br>
 <img width="600" alt="SugarTV Card in a wide and a tall dashboard slot" src="https://raw.githubusercontent.com/wiltodelta/homeassistant-sugartv-card/v0.18.0/sugartv-card-layouts.png" />
+---
 
+[⬆ Späť na obsah](#obsah)
 ## Inštalácia
 
 ### Cez **Marketplace (HACS)** (odporúčané)
@@ -96,6 +106,9 @@ alebo [SugarTV Card](https://github.com/wiltodelta/homeassistant-sugartv-card), 
 2. Reštartujte Home Assistant.
 
   
+---
+
+[⬆ Späť na obsah](#obsah)
 
 ## Nastavenie 
 
@@ -133,6 +146,9 @@ Toto nastavenie sa uloží pre daného pacienta a platí pre každý nový senzo
 
 Ak LibreLinkUp odmietne uložené prihlasovacie údaje (napríklad preto, že ste zmenili heslo), príjem údajov sa zastaví a Home Assistant zobrazí upozornenie na opravu integrácie. Kliknite na položku „Prekonfigurovať“ a zadajte nové heslo. Položka sa znovu načíta a zachová si svoje entity a zaznamenanú históriu; obnovenie trendových a delta hodnôt potrvá niekoľko minút.
 
+---
+
+[⬆ Späť na obsah](#obsah)
 
 ## Odstránenie
 
@@ -142,11 +158,17 @@ Ak LibreLinkUp odmietne uložené prihlasovacie údaje (napríklad preto, že st
 
 Odstránenie záznamu odstráni jeho zariadenia a entity z Home Assistant. Váš účet LibreLinkUp a vaše dáta u Abbott nie sú ovplyvnené.
                                               
+---
 
+[⬆ Späť na obsah](#obsah)
 
 ## Prispievanie
 
 Príspevky, hlásenia chýb a žiadosti o funkcie sú vítané! Pred otvorením pull requestu alebo issue si prečítajte [Pokyny pre prispievanie](CONTRIBUTING.md).
+
+---
+
+[⬆ Späť na obsah](#obsah)
 
 ## ❤️ Podporte projekt
 
@@ -154,6 +176,10 @@ Páči sa vám táto integrácia? Dajte jej ⭐ na GitHube. A ak vám táto inte
 
 - ☕ [Kúpiť vývoárovi kávu](https://www.buymeacoffee.com/dodog)
 - 💛 [Ko-fi](https://ko-fi.com/dodog)
+
+---
+
+[⬆ Späť na obsah](#obsah)
 
 ## Poďakovanie
 
