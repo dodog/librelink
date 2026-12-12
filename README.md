@@ -63,15 +63,15 @@ See the full example here: [mini-graph-glucose.yml](https://github.com/dodog/lib
 or you can use [LibreLink Extended Card](https://github.com/dodog/librelink-extended-card)    
 <img width="586" height="265" alt="librelink-extended-card-screenshot" src="https://raw.githubusercontent.com/dodog/librelink-extended-card/refs/heads/main/assets/screenshot.jpg" />
 
-or [SugarTV Card](https://github.com/wiltodelta/homeassistant-sugartv-card), which finds this integration's trend and measurement time on its own (`glucose_value: sensor.jane_doe_measurement`)
+or [SugarTV Card](https://github.com/wiltodelta/homeassistant-sugartv-card), which finds this integration's trend and measurement time on its own (`glucose_value: sensor.jane_doe_measurement`) <br>
 <img width="600" alt="SugarTV Card in a wide and a tall dashboard slot" src="https://raw.githubusercontent.com/wiltodelta/homeassistant-sugartv-card/v0.18.0/sugartv-card-layouts.png" />
 
 ## Installation
 
-### Via **[HACS](https://hacs.xyz/)** (recommended)
+### Via **Marketplace (HACS)** (recommended)
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=dodog&repository=librelink&category=integration)
 
-1. Add this repository `https://github.com/dodog/librelink` in HACS
+1. Click button above to Add this repository `https://github.com/dodog/librelink` in Marketplace (HACS)
 2. Click **download** on bottom right corner and install it.
 3. Restart Home Assistant.
 
