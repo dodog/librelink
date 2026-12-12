@@ -21,18 +21,18 @@ Pre každého pacienta prepojeného s vaším účtom LibreLinkUp táto integrá
 
 ## Obsah
 
-- [Funkcie](#funkcie)
-- [Entity](#vytvorené-entity)
-- [Príklady](#príklady-kariet-nástenky)
-- [Inštalácia](#inštalácia)
-- [Nastavenie](#nastavenie)
-- [Odstránenie](#odstránenie)
-- [Prispievanie](#prispievanie)
-- [Podporte projekt](#️-podporte-projekt)
-- [Poďakovanie](#poďakovanie)
+- [Funkcie](#funkcie) [⬆](#obsah)
+- [Entity](#vytvorené-entity) [⬆](#obsah)
+- [Príklady](#príklady-kariet-nástenky) [⬆](#obsah)
+- [Inštalácia](#inštalácia) [⬆](#obsah)
+- [Nastavenie](#nastavenie) [⬆](#obsah)
+- [Odstránenie](#odstránenie) [⬆](#obsah)
+- [Prispievanie](#prispievanie) [⬆](#obsah)
+- [Podporte projekt](#️-podporte-projekt) [⬆](#obsah)
+- [Poďakovanie](#poďakovanie) [⬆](#obsah)
 ---
 
-## Funkcie   [⬆](#obsah)
+## Funkcie
 - 📈 **Vylepšený výpočet trendu** — Presnejší než natívny trend senzora. Používa vážený priemer cez viacero časových okien (1 min, 5 min, 15 min) so vyhladzovacou logikou na zníženie šumu a lepšie vystihnutie skutočných fyziologických zmien namiesto spoliehania sa na surový natívny trend senzora.
 - 🎯 **Čas v rozsahu (TIR 24 h)** — Súvislý 24-hodinový percentuálny podiel nameraných hodnôt v rámci vášho cieľového rozsahu, ktorý pretrváva aj po reštartovaní Home Assistant.
 - 🩸 **Senzory pre každého pacienta** — automaticky vytvorí entity pre každého pacienta prepojeného s vaším účtom LibreLinkUp.
@@ -42,7 +42,7 @@ Pre každého pacienta prepojeného s vaším účtom LibreLinkUp táto integrá
 - 🔁 **Overovanie založené na relácii** — token sa automaticky získa na dobu trvania relácie v Home Assistant.
 - 🌍 **Podpora viacerých jazykov** — slovenčina, angličtina, nemčina, francúzština, poľština.
    
-## Vytvorené entity   [⬆](#obsah)
+## Vytvorené entity   
 
 ### `sensor`
 
@@ -66,7 +66,7 @@ Pre každého pacienta prepojeného s vaším účtom LibreLinkUp táto integrá
 | Je vysoká | `true`, ak je hladina glukózy vyššia ako nastavená horná hranica. |
 | Je nízka | `true`, ak je hladina glukózy nižšia ako nastavená dolná hranica. |       
 
-## Príklady kariet nástenky   [⬆](#obsah)
+## Príklady kariet nástenky
 
 Trendy glukózy môžete vizualizovať pomocou 
 [`mini-graph-card`](https://github.com/kalkih/mini-graph-card):
@@ -80,7 +80,7 @@ alebo môžete použiť [LibreLink Extended Card](https://github.com/dodog/libre
 alebo [SugarTV Card](https://github.com/wiltodelta/homeassistant-sugartv-card), ktorá si sama nájde trend a čas merania tejto integrácie (`glucose_value: sensor.jane_doe_measurement`) <br>
 <img width="600" alt="SugarTV Card in a wide and a tall dashboard slot" src="https://raw.githubusercontent.com/wiltodelta/homeassistant-sugartv-card/v0.18.0/sugartv-card-layouts.png" />
 
-## Inštalácia   [⬆](#obsah)
+## Inštalácia
 
 ### Cez **Marketplace (HACS)** (odporúčané)
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=dodog&repository=librelink&category=integration)
@@ -97,7 +97,7 @@ alebo [SugarTV Card](https://github.com/wiltodelta/homeassistant-sugartv-card), 
 
   
 
-## Nastavenie   [⬆](#obsah)
+## Nastavenie 
 
 Nastavenie prebieha úplne cez používateľské rozhranie Home Assistant:
 
@@ -132,6 +132,8 @@ Toto nastavenie sa uloží pre daného pacienta a platí pre každý nový senzo
 ### Ak vaše prihlásenie prestane fungovať
 
 Ak LibreLinkUp odmietne uložené prihlasovacie údaje (napríklad preto, že ste zmenili heslo), príjem údajov sa zastaví a Home Assistant zobrazí upozornenie na opravu integrácie. Kliknite na položku „Prekonfigurovať“ a zadajte nové heslo. Položka sa znovu načíta a zachová si svoje entity a zaznamenanú históriu; obnovenie trendových a delta hodnôt potrvá niekoľko minút.
+
+
 ## Odstránenie
 
 1. Prejdite do **Nastavenia → Zariadenia a služby → LibreLink**.
@@ -142,22 +144,22 @@ Odstránenie záznamu odstráni jeho zariadenia a entity z Home Assistant. Váš
                                               
 
 
-## Prispievanie   [⬆](#obsah)
+## Prispievanie
 
 Príspevky, hlásenia chýb a žiadosti o funkcie sú vítané! Pred otvorením pull requestu alebo issue si prečítajte [Pokyny pre prispievanie](CONTRIBUTING.md).
 
-## ❤️ Podporte projekt   [⬆](#obsah)
+## ❤️ Podporte projekt
 
 Páči sa vám táto integrácia? Dajte jej ⭐ na GitHube. A ak vám táto integrácia pomáha spravovať údaje o vašej cukrovke (alebo vašich blízkych), zvážte podporu jej vývoja::
 
 - ☕ [Kúpiť vývoárovi kávu](https://www.buymeacoffee.com/dodog)
 - 💛 [Ko-fi](https://ko-fi.com/dodog)
 
-## Poďakovanie   [⬆](#obsah)
+## Poďakovanie
 
 Tento projekt je odvodený a vychádza z práce [@gillesvs](https://github.com/gillesvs/librelink), [@kubasaw](https://github.com/kubasaw/librelink) a ďalších
 
-## Licencia  [⬆](#obsah)
+## Licencia
 
 Distribuované pod [MIT licenciou](LICENSE.txt).
 
