@@ -3,8 +3,8 @@
 [![Validate with Hassfest](https://github.com/dodog/librelink/actions/workflows/hassfest.yaml/badge.svg)](https://github.com/dodog/librelink/actions/workflows/hassfest.yaml)
 [![Validate with HACS](https://github.com/dodog/librelink/actions/workflows/validate.yaml/badge.svg)](https://github.com/dodog/librelink/actions/workflows/validate.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
-[🇸🇰](README-SK.MD) 
-[🇬🇧](README.MD) 
+[🇬🇧](README.md)
+[🇸🇰](README-SK.md)
 
 # LibrelinkUp Integration for Home Assistant 
 
