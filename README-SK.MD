@@ -164,11 +164,11 @@ Odstránenie záznamu odstráni jeho zariadenia a entity z Home Assistant. Váš
 
 ## Prispievanie
 
-Príspevky, hlásenia chýb a žiadosti o funkcie sú vítané! Pred otvorením pull requestu alebo issue si prečítajte [Pokyny pre prispievanie](CONTRIBUTING.md).
+Príspevky do kódu, hlásenia chýb a žiadosti o funkcie sú vítané! Pred otvorením pull requestu alebo problému (issue) si prečítajte [Pokyny pre prispievanie](CONTRIBUTING.md).
 
 ---
 
-[⬆ Späť na obsah](#obsah)
+
 
 ## ❤️ Podporte projekt
 
@@ -178,7 +178,6 @@ Páči sa vám táto integrácia? Dajte jej ⭐ na GitHube. A ak vám táto inte
 - 💛 [Ko-fi](https://ko-fi.com/dodog)
 
 ---
-
 [⬆ Späť na obsah](#obsah)
 
 ## Poďakovanie
