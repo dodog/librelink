@@ -65,6 +65,7 @@ async def async_setup_entry(
         ApplicationTimestampSensor(coordinator, pid, config_entry),
         ExpirationTimestampSensor(coordinator, pid, config_entry),
         LastMeasurementTimestampSensor(coordinator, pid),
+        LastSuccessfulSyncSensor(coordinator, pid),
         RateOfChangeSensor(coordinator, pid, unit),
         Delta1MinSensor(coordinator, pid, unit),
         Delta5MinSensor(coordinator, pid, unit),
@@ -735,3 +736,48 @@ class LastMeasurementTimestampSensor(TimestampSensor):
     def native_value(self):
         """Return the native value of the sensor."""
         return self._data.measurement.timestamp
+
+
+class LastSuccessfulSyncSensor(TimestampSensor):
+    """When LibreLinkUp last answered successfully.
+
+    This is NOT the same as "Last Measurement Timestamp". A sensor that has
+    stopped reporting freezes the measurement timestamp while syncs keep
+    succeeding; a network or auth failure freezes the sync while the last
+    measurement stays whatever it was. Comparing the two separates "the
+    connection is broken" from "the sensor is not producing data".
+
+    Availability is deliberately NOT inherited from CoordinatorEntity. Every
+    other entity here goes unavailable while the coordinator is failing, which
+    is precisely when this value is worth reading: it must survive the outage
+    in order to report how long ago the connection last worked.
+    """
+
+    @property
+    def name(self):
+        """Return the name of the sensor."""
+        return "Last Successful Sync"
+
+    @property
+    def entity_category(self):
+        """Return the category of the sensor."""
+        return EntityCategory.DIAGNOSTIC
+
+    @property
+    def icon(self):
+        """Return the icon for the frontend."""
+        return "mdi:cloud-check-outline"
+
+    @property
+    def available(self):
+        """Return True once any sync has succeeded.
+
+        Stays True when the most recent poll failed, so the frozen timestamp
+        remains visible during an outage.
+        """
+        return self.coordinator.last_successful_sync is not None
+
+    @property
+    def native_value(self):
+        """Return the native value of the sensor."""
+        return self.coordinator.last_successful_sync

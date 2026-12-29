@@ -7,6 +7,7 @@ from datetime import timedelta, datetime, timezone
 from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import ConfigEntryAuthFailed
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
+import homeassistant.util.dt as dt_util
 
 from .api import LibreLinkAPI, LibreLinkAPIAuthenticationError, LibreLinkAPIError, Patient
 from .const import DOMAIN, LOGGER, REFRESH_RATE_MIN
@@ -36,6 +37,10 @@ class LibreLinkDataUpdateCoordinator(DataUpdateCoordinator[dict[str, Patient]]):
         self.delta_results: dict[str, dict] = {}
         # Per-patient 24-hour history for longer-term metrics (e.g., TIR)
         self.history_24h: dict[str, list] = {}
+        # When LibreLinkUp last answered successfully. None until the first
+        # successful poll. Distinct from the newest measurement's timestamp -
+        # see LastSuccessfulSyncSensor in sensor.py.
+        self.last_successful_sync: datetime | None = None
 
         super().__init__(
             hass=hass,
@@ -71,6 +76,12 @@ class LibreLinkDataUpdateCoordinator(DataUpdateCoordinator[dict[str, Patient]]):
             raise ConfigEntryAuthFailed("Invalid LibreLinkUp credentials") from err
         except LibreLinkAPIError as err:
             raise UpdateFailed(f"Error communicating with LibreLinkUp: {err}") from err
+
+        # LibreLinkUp answered. Recorded here, immediately after the call
+        # returns, rather than at the end of this method: the question this
+        # answers is "is the connection working", which is settled by the
+        # response arriving, not by what the payload happens to contain.
+        self.last_successful_sync = dt_util.utcnow()
 
         # Convert to dictionary for return
         patients_dict = {patient.id: patient for patient in patients_list}
